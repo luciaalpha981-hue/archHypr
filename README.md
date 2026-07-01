@@ -1,0 +1,2 @@
+# archHypr
+arch w hyprland
